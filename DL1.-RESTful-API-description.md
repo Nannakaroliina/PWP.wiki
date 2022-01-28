@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
-Wine Appreciation API allows the user to fetch wine related information from wine bottles and wineries to wine making related information.  Wines can be filtered based on the location or specific grape type or user can get information about wineries based on their wine preferences. Wine information is available for anyone but the modifications can be only done by approved user. API can be part of a website which provides the information about wines or wineries.
+Wine Appreciation API allows the user to fetch wine related information about wines, grapes and producers.  Wines can be filtered based on the region/country or specific grape type or user can get information about producers based on their wine preferences. Wine information is available for anyone but the modifications can be only done by registered user. API can be part of a website which provides the information about wines, wine grapes and wine producers.
 
 ---
 
@@ -92,6 +92,9 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2: *Write your text here and draw the diagram*
+Wine Appreciation API allows regular user to fetch information related to wines, grapes and wine producers. Users can add, modify and remove the data. Wines have following attributes: name, 1 wine type, 1 producer, production year, alcohol percentage, volume, picture, description and 1 - many grapes. Wine type has name attribute and it can have 0 - many wines. Grape have attributes: name, 1 region, description and style. Producers have name, 1 region and description. Region has name and country information. Country has name attribute.
+
+![diagram_wine_appreciation](https://db3pap005files.storage.live.com/y4mrSfK699DLgetMIipr7T4dBGKDpI63QylUjK4swnMwdQr8TvlxNBB5boG1b83Emjgpmg_6HLj1VCT-ipSMDauc_J-mwxr0wuI8_EMFcfG0dLwHCKnaxRrEw7I7_0EiPzQaFAil5K5ExZIVVK5h4blc9mSH_vBiS5CXZEGQFZf73wgO_GXBUfeci_yHEoBTzvZ?width=690&height=531&cropmode=none)
 
 
 ---
@@ -111,7 +114,9 @@ Describe at least two clients or services that could use your Web API. You must 
 ---
 
 :pencil2: *Write your text here*
+Client 1 can be service that offers general information about wines for people who are interested in wines, collecting wines or wine tasting. Service can fetch wine information which is possible to filter based on wine type, grape type, producer or region/country information. They can add more products to database.
 
+Client 2 can be service that provides educational material related to wines. Provided functionality could include learning wine types which could use fetching method to fetch wine types and related wines to that type. Or they could fetch grape types to learn about different wines and then fetch wines related to that grape type. Or they could look for information which region this grape comes from and what producers are active on the region. 
 
 
 ## Related work
@@ -133,7 +138,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2: *Write your text here*
-
+Wine searcher API allows users to plug the wine data directly to users app or website. User can make different kind of queries to find wines. This API is pure REST. It offers possibility to fetch the wine information which contains only written data about wine, locations and prices. It can be used for wine marketplace which sells vintage wines and wants to compare the prices to make great deals.
 ---
 
 
