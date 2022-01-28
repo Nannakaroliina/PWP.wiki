@@ -142,6 +142,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 :pencil2: 
 
 Wine searcher API allows users to plug the wine data directly to users app or website. User can make different kind of queries to find wines. This API is pure REST. It offers possibility to fetch the wine information which contains only written data about wine, locations and prices. It can be used for wine marketplace which sells vintage wines and wants to compare the prices to make great deals.
+
 ---
 
 
