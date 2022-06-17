@@ -3,5 +3,6 @@
 | Group Number | 
 | Wine Appreciation | 
 | Nanna Setämaa |
+| Henna Tammia |
 
 
