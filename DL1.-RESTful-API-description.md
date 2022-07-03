@@ -93,9 +93,9 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: 
 
-Wine Appreciation API allows regular user to fetch information related to wines, grapes and wine producers. Users can add, modify and remove the data. Wines have following attributes: name, 1 wine type, 1 producer, production year, alcohol percentage, volume, picture, description and 1 - many grapes. Wine type has name attribute and it can have 0 - many wines. Grape have attributes: name, 1 region, description and style. Producers have name, 1 region and description. Region has name and country information. Country has name attribute.
+Wine Appreciation API allows regular user to fetch information related to wines, grapes and wine producers. Users can add, modify and remove the data. Wines have following attributes: name, 1 wine type, 1 producer, production year, alcohol percentage, volume, picture, description and 1 main grape. Wine type has name attribute and it can have 0 - many wines. Grape have attributes: name, 1 region, description and style. Producers have name, 1 region and description. Region has name and country information. Country has name attribute.
 
-![diagram_wine_appreciation](https://db3pap005files.storage.live.com/y4mrSfK699DLgetMIipr7T4dBGKDpI63QylUjK4swnMwdQr8TvlxNBB5boG1b83Emjgpmg_6HLj1VCT-ipSMDauc_J-mwxr0wuI8_EMFcfG0dLwHCKnaxRrEw7I7_0EiPzQaFAil5K5ExZIVVK5h4blc9mSH_vBiS5CXZEGQFZf73wgO_GXBUfeci_yHEoBTzvZ?width=690&height=531&cropmode=none)
+![diagram_wine_appreciation](https://1drv.ms/u/s!AtVbGqtsfAOFoftDI6fZzjZvfVq7Rg?e=mS2Jyj)
 
 
 ---
