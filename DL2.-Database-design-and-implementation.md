@@ -86,7 +86,7 @@ Represents the different possible types of wine.
 |type|String|max length 50|Type of wine, eg., red, white, sparkling|not null|| 
 
 ### wine
-Represents the actual wine.
+Represents the actual wine produced.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
@@ -125,7 +125,7 @@ The country where the winery / region is located.
 |name|String|max length 64||not null|| 
 
 ### grape
-Represents the grape varieties used in making the wines.
+Represents the grape varieties used in making wine.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
