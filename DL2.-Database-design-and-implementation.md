@@ -78,13 +78,60 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
+### wine_type
+Represents the different possible types of wine.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
+|type|String|max length 50|Type of wine, eg., red, white, sparkling|not null|| 
 
+### wine
+Represents the actual wine.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
+|name|String|max length 128|Official name|not null|| 
+|wine_type_id|Integer|Limited to values in wine_type.id|The type of the wine||FK| 
+|producer_id|Integer|Limited to values in producer.id|The wine's primary producer||FK| 
+|year_produced|Integer|Limited to values up to the current year|||| 
+|alcohol_percentage|Integer|Limited to values between 0 and 100|||| 
+|volume|Integer|Larger than 0|||| 
+|picture|||||| 
+|description|String|Max length 500|||| 
+|grape_id|Integer|Limited to values in grape.id|Primary grape used to make the wine||FK| 
+
+### producer
+Represents the wineries producing wine.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
+|name|String|max length 128||not null|| 
+|region_id|Integer|Limited to values in region.id||not null|FK| 
+|description|String|max length 500|||| 
+
+### region
+The geographical region where the winery is located.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
+|name|String|max length 128||not null|| 
+|country_id|Integer|Limited to values in country.id||not null|FK| 
+
+### country
+The country where the winery / region is located.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
+|name|String|max length 64||not null|| 
+
+### grape
+Represents the grape varieties used in making the wines.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
+|name|String|max length 64||not null|| 
+|region_id|Integer|Limited to values in region.id|Region where the grape is cultivated|not null|FK| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
