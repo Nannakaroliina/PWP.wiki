@@ -83,7 +83,7 @@ Represents the different possible types of wine.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
-|type|String|max length 50|Type of wine, eg., red, white, sparkling|not null|| 
+|type|String|max length 64|Type of wine, eg., red, white, sparkling|not null|| 
 
 ### wine
 Represents the actual wine produced.
@@ -128,10 +128,11 @@ The country where the winery / region is located.
 Represents the grape varieties used in making wine.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
 |name|String|max length 64||not null|| 
 |region_id|Integer|Limited to values in region.id|Region where the grape is cultivated|not null|FK| 
+|description|String|Max length 500|||| 
+|style|String|Max length 64|Style of wine grape is used for||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
