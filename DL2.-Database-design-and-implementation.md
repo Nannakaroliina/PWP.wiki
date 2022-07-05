@@ -94,7 +94,7 @@ Represents the actual wine produced.
 |wine_type_id|Integer|Limited to values in wine_type.id|The type of the wine||FK| 
 |producer_id|Integer|Limited to values in producer.id|The wine's primary producer||FK| 
 |year_produced|Integer|Limited to values up to the current year|||| 
-|alcohol_percentage|Integer|Limited to values between 0 and 100|||| 
+|alcohol_percentage|Float|Limited to values between 0 and 100|||| 
 |volume|Integer|Larger than 0|||| 
 |picture|||||| 
 |description|String|Max length 500|||| 
