@@ -91,6 +91,7 @@ Represents the actual wine produced.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
 |name|String|max length 128|Official name|not null|| 
+|style|String|Max length 64|Describes the use, taste and/or feel of the wine||| 
 |wine_type_id|Integer|Limited to values in wine_type.id|The type of the wine||FK| 
 |producer_id|Integer|Limited to values in producer.id|The wine's primary producer||FK| 
 |year_produced|Integer|Limited to values up to the current year|||| 
@@ -132,7 +133,6 @@ Represents the grape varieties used in making wine.
 |name|String|max length 64||not null|| 
 |region_id|Integer|Limited to values in region.id|Region where the grape is cultivated|not null|FK| 
 |description|String|Max length 500|||| 
-|style|String|Max length 64|Style of wine grape is used for||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
