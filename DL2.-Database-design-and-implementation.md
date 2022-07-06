@@ -91,7 +91,7 @@ Represents the actual wine produced.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
 |name|String|max length 128|Official name|not null|| 
-|style|String|Max length 128|Describes the taste and/or feel of the wine||| 
+|style|String|Max length 128|Can describe the use, preparation, taste, feel, etc. of the wine||| 
 |wine_type_id|Integer|Limited to values in wine_type.id|The type of the wine||FK| 
 |producer_id|Integer|Limited to values in producer.id|The wine's primary producer||FK| 
 |year_produced|Integer|Limited to values up to the current year|||| 
