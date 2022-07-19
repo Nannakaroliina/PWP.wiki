@@ -97,7 +97,7 @@ Represents the actual wine produced.
 |year_produced|Integer|Limited to values up to the current year|||| 
 |alcohol_percentage|Float|Limited to values between 0 and 100|||| 
 |volume|Integer|Larger than 0|||| 
-|picture|||||| 
+|picture|String|Max length 500|S3 bucket url for wine picture||| 
 |description|String|Max length 500|||| 
 |grape_id|Integer|Limited to values in grape.id|Primary grape used to make the wine||FK| 
 
