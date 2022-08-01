@@ -134,6 +134,16 @@ Represents the grape varieties used in making wine.
 |region_id|Integer|Limited to values in region.id|Region where the grape is cultivated|not null|FK| 
 |description|String|Max length 500|||| 
 
+### user
+Represents the user to access restricted api endpoints.
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
+|username|String|max length 128|Login username|not null||
+|password|String|max length 128|Login password|not null|| 
+|email|String|max length 128|User email|not null||
+|role|String|max length 128|Role defining which endpoints to access||| 
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
