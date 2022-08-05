@@ -134,7 +134,7 @@ Represents the grape varieties used in making wine.
 |region_id|Integer|Limited to values in region.id|Region where the grape is cultivated|not null|FK| 
 |description|String|Max length 500|||| 
 
-###Diagram of wine and its associates:
+### Diagram of wine and its associates:
 
 ![winedb drawio](https://user-images.githubusercontent.com/94059323/183095877-2d51595c-8fa2-48d2-8e43-fb5d4b6bb34b.png)
 
