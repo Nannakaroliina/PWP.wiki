@@ -83,7 +83,7 @@ Represents the different possible types of wine.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
-|type|String|max length 64|Type of wine, eg., red, white, sparkling|not null|| 
+|type|String|max length 50|Type of wine, eg., red, white, sparkling|not null|| 
 
 ### wine
 Represents the actual wine produced.
@@ -91,7 +91,7 @@ Represents the actual wine produced.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
 |name|String|max length 128|Official name|not null|| 
-|style|String|Max length 128|Can describe the use, preparation, taste, feel, etc. of the wine||| 
+|style|String|Max length 64|Can describe the use, preparation, taste, feel, etc. of the wine||| 
 |wine_type_id|Integer|Limited to values in wine_type.id|The type of the wine||FK| 
 |producer_id|Integer|Limited to values in producer.id|The wine's primary producer||FK| 
 |year_produced|Integer|Limited to values up to the current year|||| 
@@ -106,8 +106,8 @@ Represents the wineries producing wine.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
-|name|String|max length 128||not null|| 
-|region_id|Integer|Limited to values in region.id||not null|FK| 
+|name|String|max length 128|||| 
+|region_id|Integer|Limited to values in region.id|||FK| 
 |description|String|max length 500|||| 
 
 ### region
@@ -116,7 +116,7 @@ The geographical region where the winery is located.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Larger than 0|unique identifier|not null, unique|PK| 
 |name|String|max length 128||not null|| 
-|country_id|Integer|Limited to values in country.id||not null|FK| 
+|country_id|Integer|Limited to values in country.id|||FK| 
 
 ### country
 The country where the winery / region is located.
@@ -134,6 +134,10 @@ Represents the grape varieties used in making wine.
 |region_id|Integer|Limited to values in region.id|Region where the grape is cultivated|not null|FK| 
 |description|String|Max length 500|||| 
 
+###Diagram of wine and its associates:
+
+![winedb drawio](https://user-images.githubusercontent.com/94059323/183095877-2d51595c-8fa2-48d2-8e43-fb5d4b6bb34b.png)
+
 ### user
 Represents the user to access restricted api endpoints.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -143,6 +147,9 @@ Represents the user to access restricted api endpoints.
 |password|String|max length 128|Login password|not null|| 
 |email|String|max length 128|User email|not null||
 |role|String|max length 128|Role defining which endpoints to access||| 
+
+### user diagram
+![user drawio](https://user-images.githubusercontent.com/94059323/183095446-e825ccaf-0854-4e05-8720-5617fdaf5d87.png)
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -155,6 +162,7 @@ Represents the user to access restricted api endpoints.
 </summary>
 
 <bloquote>
+
 <strong>The code repository must contain: </strong>
 <ol>
 <li>The ORM models and functions</li>
@@ -190,4 +198,5 @@ Represents the user to access restricted api endpoints.
 |||| 
 |||| 
 |||| 
-|||| 
+||||
+ 
