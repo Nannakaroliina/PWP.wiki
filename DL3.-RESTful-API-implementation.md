@@ -56,8 +56,22 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|UserLogin             |/login        |Logs registered in user|POST                 |yes|
+|UserLogout            |/logout       |Logs out user         |POST                  |yes|
+|UserRegister          |/register     |Registers new user    |POST                  |yes|
+|UserItem              |/user/{username}|Finds user by username|GET                 |yes| 
+|Wine_typeList         |/wine_types   |List of all wine types|GET, POST             |yes|
+|Wine_typeItem         |/wine_types/{type}|A single wine type|GET, DELETE, PATCH    |yes|
+|WineList|/wines|List of all wines|GET, POST|yes|
+|WineItem|/wines/{name}|A single wine|GET, DELETE, PATCH|yes|
+|GrapeList|/grapes|List of all grapes|GET, POST|yes|
+|GrapeItem|/grapes/{name}|A single grape|GET, DELETE, PATCH|yes|
+|ProducerList|/producers|List of all producers|GET, POST|yes|
+|ProducerItem|/producers/{name}|A single producer|GET, DELETE, PATCH|yes|
+|RegionList|/regions|List of all regions|GET, POST|yes|
+|RegionItem|/regions/{name}|A single region|GET, DELETE, PATCH|yes|
+|CountryList|/countries|List of all countries|GET, POST|yes|
+|CountryItem|/countries/{name}|A single country|GET, DELETE, PATCH|yes|
 
 ---
 
