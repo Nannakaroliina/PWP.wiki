@@ -255,7 +255,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Planning|Henna & Nanna|1h| 
+|Writing tests|Nanna|30h| 
+|Resource Implementation|Henna|30h| 
+|Authentication|Nanna|10h| 
+|Documentation|Nanna & Henna|1h|
