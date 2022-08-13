@@ -59,7 +59,7 @@ A list of all implemented resources. Consider that you do not need to implement 
 |UserLogin             |/login        |Logs registered in user|POST                 |yes|
 |UserLogout            |/logout       |Logs out user         |POST                  |yes|
 |UserRegister          |/register     |Registers new user    |POST                  |yes|
-|UserItem              |/user/{username}|Finds user by username|GET                 |yes| 
+|UserItem              |/user/{username}|Finds user by username|GET, DELETE         |yes| 
 |Wine_typeList         |/wine_types   |List of all wine types|GET, POST             |yes|
 |Wine_typeItem         |/wine_types/{type}|A single wine type|GET, DELETE, PATCH    |yes|
 |WineList|/wines|List of all wines|GET, POST|yes|
