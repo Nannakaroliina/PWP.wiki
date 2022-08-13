@@ -163,7 +163,11 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Our API conforms to the statelessness of REST, as with no resource does the server bother stalking the client i.e. remember the state the client is in. For example, if a user wants to add a new wine to the database, and in preparation, makes a GET request to inspect the list of readily existing wines. The server responds with a list and promptly forgets about the user. When the user is ready to make a POST request to the server with a new wine, the server has treats the user exactly the same as it would in the case that the user made the POST request straight away. 
+
+Each resource has an address. For example, a grape called 'Sangiovese' can be accessed via '/api/grapes/Sangiovese'. A producer called 'Areni' can be accessed via '/api/producers/Areni'. For all wine resources, collections can be accessed the same way: 'api/wines' or 'api/regions', etc. The addresses are unique, as no two wines, no two grapes can have the exact same name.
+
+Our API does not stray from the standardised behaviours when it comes to out HTTP methods. Out GET methods return representations without modifications to the originals, POST adds a new resource, DELETE removes it, and PATCH changes an existing one. No deviations are made.
 
 ---
 
