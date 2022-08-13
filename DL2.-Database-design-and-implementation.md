@@ -194,9 +194,11 @@ Represents the user to access restricted api endpoints.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-||||
+|Planning|Henna & Nanna| 2h | 
+|Database Models|Henna|30h| 
+|Database Models|Nanna|15h| 
+|Documentation|Henna|2h| 
+|Database population|Nanna|5h|
+|Access Methods|Nanna|5h|
+|Access Methods|Henna|5h|
  
