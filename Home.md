@@ -1,7 +1,7 @@
-| Programmable Web Project Spring 2021 | 
+| Programmable Web Project Summer 2021 | 
 | ----------- | 
 | Group Number | 
-| Wine Appreciation | 
+| WineTime | 
 | Nanna Setämaa |
 | Henna Tammia |
 
