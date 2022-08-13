@@ -149,8 +149,5 @@ Wine searcher API allows users to plug the wine data directly to users app or we
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Planning|Henna & Nanna|4h| 
+|Documentation|Henna & Nanna|2| 
