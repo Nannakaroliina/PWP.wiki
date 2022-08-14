@@ -7,6 +7,11 @@
 
 <bloquote>
 List here all what can be consired as extra work.
+
+* Implementing AWS S3 Bucket methods for uploading images + getting presigned urls for images.
+  Included setting up the AWS S3 Bucket and proper access rights for the bucket.
+* Setting up the deployment environment in Heroic for the API
+
 </bloquote>
 
 </details>
