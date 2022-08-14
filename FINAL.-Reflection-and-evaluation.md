@@ -76,6 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 The gaping hole in our API is obviously the hypermedia component. While our API works for a purpose just fine without it, would hypermedia make it much more versatile and arguably user-friendly. Without hypermedia, our API essentially a digitalised, relational dictionary, but you still need to manually look up (or guess) the page numbers to get more information on a specific article. For example, client GETs list of wines from /api/wines, sees a grape they want more data on, but in order to do that, client needs to find their own way to the grape through /api/grapes/grape. Hypermedia could give the client the instructions straight away, eliminating the need for head-scratching. The grape could be accessed in many ways, and something like /api/wines/wine/grape would make inspecting a specific wine more straight forward for the client. Hypermedia adds a new level of 'sophistication' to the API, and, keeping up with the dictionary metaphor, would elevate the dictionary to something a kind to Wikipedia, where the articles on which more data is available, as well as where that data is located, are readily given and no guesswork is required.
+
 Something to also consider, would be more complex posting. The nesting of resources within each other was a bit problematic, and now that we are older and wiser, it could be a bit more flexible. As is, when a client POSTs a wine, grape, producer or any other resource with nested fields, if client has included values for the nested fields, the only allowed value is that of "name" (or "type" for wine_type). If the client includes more, the request is rejected as it doesn't pass the used schema validation. Allowing the client to include more data would make the API more user-friendly and efficient to use, if client could simultaneously post e.g., both a wine and a new associated grape instead of separately or having to patch the added grape with the rest of the data.
 
 
@@ -115,6 +116,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 The importance of planning is much proclaimed, yet in practice it still seems to be forgotten. We started of quite strong, we made a plan with time constraints for the first two deadlines and followed it. For the next one we made a plan but forgot the time constraint. And to clarify, by "planning" we mean proper "writing things down" sort of planning. This would have helped make the course more into a steady marathon than multiple sporadic sprints, especially towards the end of the course. 
+
 On the flip side, we also learnt that even when things are planned out, plans are for guidance rather than absolute rules. Sometimes the planned, well-thought out way simply does not work and it's okay to take a new approach. On top of this, the importance of a "fresh pair of eyes" was definitely something very present through out our project. When each semicolon makes a difference, staring at the same page with the same eyes for eight hours tends to make one "blind" to one's own work. This is something we all know and is cliché, but seeing it yet again in action only reiterates its point.
 
 
@@ -192,6 +194,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 A great thing about the course is that a project course actually includes a project. It is great that the project is chopped up into smaller chunks, and the individual deadlines are definitely something we can appreciate even though we did not experience them as we did the course in summer. The connection between the exercises and the course project is also somethings we appreciate. While the extensive documentation was annoying at times, we think it is still better to require more detailed documentation when learning to implement and plan out new things, as having to verbalise what was done and why makes things stick better. 
+
 There isn't much we would change. Project courses often come up short with clear and sufficient instructions, but we feel that the instructions for this course were both of those things.
 
 
