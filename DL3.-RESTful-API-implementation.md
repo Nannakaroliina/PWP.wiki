@@ -252,7 +252,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+The API uses JWT based access token authentication. Original plan was to restrict the access based on role but since the time for implementation was limited it was not finalised. JWT access token is required through header or set to cookies when making requests. The restricted endpoints are all POST, DELETE and PATCH endpoints. This is because we want the data to be available for all users to fetch through GET calls but we want only registered users to be able to add, modify or delete data.
 
 ---
 
