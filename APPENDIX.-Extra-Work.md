@@ -34,8 +34,8 @@ You can get a maximum of 15 points. Those points can only be used if the student
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+| AWS S3 Bucket | Nanna | 5h | 
+| Heroku Deployment | Nanna | 3h | 
 |||| 
 |||| 
 |||| 
