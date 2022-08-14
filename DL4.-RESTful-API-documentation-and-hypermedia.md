@@ -66,7 +66,7 @@ Include a state diagram of your application, in which each resource is a state. 
 
 ![winemachine drawio(2)](https://user-images.githubusercontent.com/94059323/184547605-0fd0f70f-4959-4f3c-83b5-62fc454c12a8.png)
 
-The wine associated resources all function similarly. For each one there is an item - collection relation connecting the lists and singles to each other. For each **item ** (wine_type, wine, grape, producer, region and country) the possible transitions are 
+The wine associated resources all function similarly. For each one there is an item - collection relation connecting the lists and singles to each other. For each **item** (wine_type, wine, grape, producer, region and country) the possible transitions are 
  * DELETE which deletes the resource
  * EDIT which can be used to alter the resource
 
